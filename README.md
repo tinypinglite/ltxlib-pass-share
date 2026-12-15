@@ -50,7 +50,7 @@ curl -H "Cookie: ltx_pass=${LTX_PASS}" https://ltxlib.dpdns.org/
 
 ## 更新机制
 
-- 由私有仓库 `tinypinglite/ltxlib-pass-auto` 中的 GitHub Actions 每 2 天定时获取一次，也支持手动触发。
+- 由私有仓库 `tinypinglite/ltxlib-pass-auto` 中的 GitHub Actions 每天定时获取一次，也支持手动触发。
 - 只有通过站点握手校验（`verified=true`）且未过期的通行证才会写入本仓库；获取失败时保留上一次的文件。
 - 通行证有效期约 7 天，站点也可能提前作废。
 - 文件使用 UTC 时间记录 `updated_at` 和 `expires_at`。
